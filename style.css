@@ -1,0 +1,211 @@
+*,
+*::before,
+*::after {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+scroll-behavior: smooth;
+}
+body{
+font-size: 1.2em;
+font-family:'Times New Roman', Times, serif;
+background-image: url('https://static.vecteezy.com/system/resources/previews/035/703/246/non_2x/horizontal-abstract-banner-in-beige-color-sand-background-empty-illustration-for-presentation-cover-transparent-webdesign-illustration-vector.jpg');
+}
+h1,h2,h3,h4,button,a , input {
+font-family: sans-serif;
+}
+.container{
+max-width:  1450px;
+margin-inline: auto;
+}
+header{
+background-color: lightseagreen;
+margin-bottom: 20px;
+border-radius: 10px;
+height: 70px;
+}
+header > .container{
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding-inline: 1rem;
+min-height:3.5rem;
+font-weight: 600;
+
+}
+ul{
+list-style: none;  
+display: flex; 
+flex-wrap: wrap; 
+justify-content: center;
+gap : 2rem;
+}
+ul a {
+text-decoration: none;    
+color:white;
+font-size: 1.2em;
+letter-spacing: 0.15em;
+}
+input , button{
+padding: 0.3em 1em;
+border-radius: 20px;
+font-size: 0.9em;
+font-weight: 700;
+}
+button{
+--light : 31% ;
+background-color: hsl(120, 89%, var(--light));
+color:white;
+transition: background-color 250ms ease-in-out;
+flex-grow: none;
+}
+button:hover{
+--light : 36%;
+}
+
+@media only screen and (max-width:900px) {
+    header > .container{
+        flex-direction: column;
+        gap:1em
+    }
+    aside{
+    grid-column: 1/-1;
+    }
+    main{
+        grid-column: span 2;
+    }
+}
+
+h1{
+    text-align: center;
+    grid-column: 1 /-1;
+    color: lightseagreen;
+    text-decoration: underline;
+}
+main{
+    display: grid;
+    grid-template-rows: auto auto;
+    padding-inline: 0.5em;
+}
+#sort{
+    margin-left: auto;
+    max-height: 2em;
+}
+.not-found{
+    text-align: center;
+    font-size: 2rem;
+}
+.grid-container {
+display: grid;
+grid-template-columns: min(300px , 100%) 1fr;
+gap: 1em;
+padding-top: 1em;
+}
+.product-container{
+ display: grid;
+ grid-template-columns: repeat(auto-fit , minmax(275px , 1fr));
+ gap: 0.9em;
+}
+.card{
+    text-align: center;
+    max-width: 400px;
+    justify-self: center;
+     box-shadow: 2px 4px 10px #c4c4c4 , -4px -4px 12px rgb(255, 255, 255);
+     border: 2px solid lightseagreen;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: box-shadow 250ms ease-in-out;
+
+}
+.card:hover{
+      box-shadow: -4px -4px 10px #dedddd, 4px 4px 12px lightseagreen;
+}
+.card-img >img{
+width: 70%;
+object-fit: cover;
+object-position: center;
+display: inline-block;
+}
+.card-body{
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ padding: 1em;
+}
+.detailBtn{
+    margin-top: 0.5em;
+    cursor: pointer;
+    background-color: lightseagreen;
+    color: whitesmoke;
+}
+select {
+  font-size: 1em;
+  margin-top: 1rem;
+  padding-inline: 0.5em;
+  padding-block: 0.4em;
+  border-radius: 5px;
+  border: 1px solid #cccccc;
+  background-color: #fff;
+  cursor: pointer;
+  margin-bottom: 1rem;
+}
+
+select:focus {
+  outline: none;
+  border-color:lightseagreen;
+  box-shadow: 0 0 0 0.2rem lightseagreen;
+
+}
+option{
+padding: 0.5em;
+}
+.brandConatiner{
+ padding-top: 1em;
+ display: flex;
+ gap: 0.5em;
+ flex-wrap: wrap;
+}
+.brand{
+    background-color:lightseagreen;
+    color: white;
+    font-weight: 600;
+    padding: 0.3em 0.7em;
+    border-radius: 5px;
+    box-shadow: 2px 4px 6px grey;
+    transition: background-color 250ms ease-in-out;
+}
+.brand:hover{
+    background-color: lightseagreen;
+}
+.price{
+padding-top: 0.4em;
+font-weight: 600;
+color:lightseagreen;
+}
+.productDialog{
+max-width: 80vw !important;
+margin: auto;
+border: 2px solid lightseagreen; ;
+padding: 0.5em;
+}
+.dialogContent{
+  display: flex;
+  flex-wrap: wrap;
+  gap:0.3em ;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+
+}
+.closeDialog{
+    display: block;
+    margin-inline: auto;
+     padding: 0.5em 2em;
+     background-color: lightseagreen;
+     color: whitesmoke;
+     cursor: pointer;
+}
+.des{
+    max-width: 200px;
+}

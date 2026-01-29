@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fetch products Assignment</title>
+   <!-- google fonts --
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link href="https://fonts.googleapis.com/css2?family=Moon+Dance&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+ 
+    <!--custon style sheet  -->
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+<dialog class="productDialog">
+  <div class="dialogContent"></div>
+  <button class="closeDialog">Close</button>
+</dialog>
+<!-- header start -->
+<header>
+<div class="container">
+ <h2 style="color: bisque; font-size: 30px; font-family: serif; padding: 15px;">IDEAL.Pk</h2>
+ <nav>
+  <ul>
+    <li><a href="#" style="font-weight: bold; font-family: serif; color: bisque;">Home</a></li>
+    <li><a href="#" style="font-weight: bold; font-family: serif; color: bisque;">About</a></li>
+    <li><a href="#" style="font-weight: bold; font-family: serif; color: bisque;">Contact</a></li>
+  </ul>
+ </nav>
+
+ <form role="search">
+  <input type="search" id="search-input"  placeholder="Enter a product name" style="border: 2px solid whitesmoke;">
+  <button type="submit" id="submit-btn" style="background-color: bisque; border: 2px solid lightseagreen; color: lightseagreen;">Search</button>
+</form>
+</div>
+</header>
+
+<section>
+  <div class="container">
+    
+                                    
+    <div class="grid-container">
+      <aside>
+        <h2 style="font-weight: bold; font-family: serif; color: lightseagreen;">Filter Categories</h2>
+        <select name="categories" id="Select-categories" style="font-weight: bold; font-family: serif; color: lightseagreen;">
+      
+          <option value="categories">Categories</option>
+          <option value="beauty">Beauty</option>
+          <option value="fragrances">Fragrances</option>
+          <option value="furniture">Furniture</option>
+          <option value="groceries">Groceries</option>
+         
+        </select>
+
+        <h2 style="font-weight: bold; font-family: serif; color: lightseagreen; text-decoration: underline;">Filter By Brands</h2>
+
+        <div class="brandConatiner">
+        <span class="brand" style="color: bisque;">Glamour Beauty</span>
+        <span class="brand" style="color: bisque;">Essence</span>
+        <span class="brand" style="color: bisque;">Velvet Touch</span>
+        <span class="brand" style="color: bisque;">Annibale Colombo</span>
+        <span class="brand" style="color: bisque;">Gucci</span>
+        <span class="brand" style="color: bisque;">Chanel</span>
+        <span class="brand" style="color: bisque;">Calvin Klein</span>
+        <span class="brand" style="color: bisque;">Nail Couture</span>
+        <span class="brand" style="color: bisque;">Furniture Co.</span>
+        <span class="brand" style="color: bisque;">Chic Cosmetics</span>
+        <span class="brand" style="color: bisque;">All Brands</span>
+
+      </div>
+      </aside>
+
+      <main class="main-container">
+           <h1>IDEAL PRODUCTS</h1>
+           <select name="priceSorting" id="sort" style="font-weight: bold; font-family: serif; color: lightseagreen;">
+            <option value="sortByPrice">Sort By Price</option>
+            <option value="lowToHigh">Low to High</option>
+            <option value="highToLow">High to Low</option>
+           </select>
+         
+          <div class="product-container">
+            <!-- fetched cards here -->
+          </div>
+      </main>
+
+    </div>
+  </div>
+
+  <footer style="background-color: lightseagreen;width: 100%; height: 70px; color: bisque; text-align: center; font-size: 30px; font-weight: bold; padding: 15px; border-radius: 10px;margin-top: 20px;">
+    <div>
+      <p>
+       2025 idealstore@gmail.com | Erum Naz
+      </p>
+    </div>
+  </footer>
+</section>
+
+
+
+
+
+<!-- js file -->
+    <script src="./app.js"></script>
+</body>
+
+</html>
